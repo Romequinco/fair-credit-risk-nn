@@ -200,7 +200,7 @@ junio a las 18:00 por el aula virtual (repositorio de GitHub + documento PDF) y 
   MC-Dropout (07). Decisiones D-MB.1 a D-MB.5 confirmadas.
 - ✅ **Tarea 1 — Capa custom** (`notebooks/04_tarea1_capa_custom.ipynb`): `DebtRatioSaturatingLayer` (DTI + saturación
   `x^p` entrenable) integrada en el MLP. AUC test 0,7437 y brecha 5,33 pp, prácticamente igual que la base (la versión
-  anterior de este README daba AUC ≈ 0,745 y «mejora del group gap»; la salida del notebook y el informe dan esas cifras).
+  anterior de este README daba AUC ≈ 0,745 y «mejora del group gap»; las cifras correctas, 0,7437 y 5,33 pp, son las de la salida del notebook y coinciden con el informe).
 - ✅ **Tarea 2 — FAIR loss** (`notebooks/05_tarea2_fair_loss.ipynb`): `L = BCE(ŷ, TARGET) + λ·D(ŷ, S)` con corr²
   (principal), HSIC y MMD, diferenciables sobre la probabilidad sigmoide. El género viaja en `y_true = [TARGET, S]`
   (patrón D-2.5). Alimenta el barrido de λ y la tabla E5. Decisiones D-2.x confirmadas. En el barrido aislado de este
